@@ -49,17 +49,14 @@ const sinan = {
 
 ---
 
+
 ## 03 — Activity
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sinan-TK&show_icons=true&hide_border=true&title_color=1746FF&icon_color=1746FF&bg_color=F7F7F5&text_color=111111"/>
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sinan-TK&layout=compact&hide_border=true&title_color=1746FF&bg_color=F7F7F5&text_color=111111"/>
-
-  <br/><br/>
-
-  <img width="80%" src="https://streak-stats.demolab.com?user=Sinan-TK&hide_border=true&background=F7F7F5&ring=1746FF&fire=1746FF&currStreakLabel=1746FF"/>
+  <img width="100%"
+    src="https://streak-stats.demolab.com?user=Sinan-TK&hide_border=true&background=00000000&ring=1746FF&fire=1746FF&currStreakLabel=1746FF&theme=transparent"
+    alt="Contribution streak"/>
 
 </div>
 
@@ -67,9 +64,13 @@ const sinan = {
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sinan-TK/Sinan-TK/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sinan-TK/Sinan-TK/output/github-contribution-grid-snake.svg"/>
-    <img width="100%" alt="Contribution animation" src="https://raw.githubusercontent.com/Sinan-TK/Sinan-TK/output/github-contribution-grid-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Sinan-TK/Sinan-TK/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Sinan-TK/Sinan-TK/output/github-contribution-grid-snake.svg"/>
+    <img width="100%"
+      alt="Contribution animation"
+      src="https://raw.githubusercontent.com/Sinan-TK/Sinan-TK/output/github-contribution-grid-snake.svg"/>
   </picture>
 </div>
 
