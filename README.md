@@ -9,26 +9,32 @@
 <!-- SOCIAL ICONS -->
 
 <!-- SOCIAL BUTTONS -->
-<div align="center">
 
-  <a href="https://www.linkedin.com/in/muhammedsinantk">
-    <img src="https://img.shields.io/badge/LinkedIn-1746FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/sin4en_">
-    <img src="https://img.shields.io/badge/Instagram-1746FF?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  &nbsp;
-  <a href="mailto:sinantkthonikadavath@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1746FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-1746FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-
-</div>
-
+<!-- FULL WIDTH SOCIAL BUTTONS -->
+<table width="100%">
+  <tr>
+    <td width="25%" align="center">
+      <a href="https://www.linkedin.com/in/muhammedsinantk">
+        <img width="100%" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+      </a>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://instagram.com/sin4en_">
+        <img width="100%" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+      </a>
+    </td>
+    <td width="25%" align="center">
+      <a href="mailto:sinantkthonikadavath@gmail.com">
+        <img width="100%" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+      </a>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://sinan-tk.in">
+        <img width="100%" src="https://img.shields.io/badge/Portfolio-181818?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
