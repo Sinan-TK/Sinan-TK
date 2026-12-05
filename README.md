@@ -7,19 +7,28 @@
 <br/>
 
 <!-- SOCIAL ICONS -->
+
+<!-- SOCIAL BUTTONS -->
 <div align="center">
+
   <a href="https://www.linkedin.com/in/muhammedsinantk">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-1746FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="https://instagram.com/sin4en_">
-    <img src="https://skillicons.dev/icons?i=instagram" width="42" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/Instagram-1746FF?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   &nbsp;
   <a href="mailto:sinantkthonikadavath@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/Email-1746FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
+  &nbsp;
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-1746FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+
 </div>
+
 
 ---
 
