@@ -1,33 +1,37 @@
 
 <!-- PERSONAL BANNER -->
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Sinan TK"/>
+  <img src="./assets/banner.png" width="100%" alt="Sinan TK — Software Engineer"/>
 </div>
 
 <br/>
 
-<!-- SOCIAL LINKS -->
+<!-- SOCIAL ICONS -->
 <div align="center">
-
-  [LinkedIn](https://www.linkedin.com/in/muhammedsinantk)
-  &nbsp; / &nbsp;
-  [Instagram](https://instagram.com/sin4en_)
-  &nbsp; / &nbsp;
-  [Email](mailto:sinantkthonikadavath@gmail.com)
-
+  <a href="https://www.linkedin.com/in/muhammedsinantk">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://instagram.com/sin4en_">
+    <img src="https://skillicons.dev/icons?i=instagram" width="42" alt="Instagram"/>
+  </a>
+  &nbsp;
+  <a href="mailto:sinantkthonikadavath@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Gmail"/>
+  </a>
 </div>
 
 ---
 
 ## 01 — About me
 
-Hey, I'm **Sinan TK**, a software developer.
+Hey, I'm **Sinan TK**, a Software Engineer.
 
 Passionate about technology, coding and learning new things.
 
 ```javascript
 const sinan = {
-    role: "Software Developer",
+    role: "Software Engineer",
     stack: ["JavaScript", "React", "Node.js", "MongoDB"],
     mindset: "Always learning"
 };
@@ -38,7 +42,7 @@ const sinan = {
 ## 02 — Technologies
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,mongodb,html,css&theme=light" />
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,mongodb,html,css&theme=light" width="65%" alt="Technology stack"/>
 </div>
 
 <br/>
@@ -72,11 +76,12 @@ const sinan = {
 ---
 
 <div align="center">
-
-  <sub>S I N A N &nbsp; T K</sub>
-
-  <br/><br/>
-
   <img src="https://komarev.com/ghpvc/?username=Sinan-TK&color=1746FF&style=flat-square&label=Visitors"/>
+</div>
 
+<br/>
+
+<!-- ANIMATED FOOTER -->
+<div align="center">
+  <img src="./assets/footer.gif" width="100%" alt="Sinan TK — Glitch Animation"/>
 </div>
